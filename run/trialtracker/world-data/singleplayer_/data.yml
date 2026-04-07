@@ -1,0 +1,65 @@
+world_id: singleplayer/.
+seen_vaults:
+- -414,5,-440
+- -407,6,-432
+- 812,-7,752
+- 794,1,757
+- 830,-6,752
+opened_vaults:
+- -407,6,-432
+- -414,5,-440
+- 812,-7,752
+- 830,-6,752
+- 794,1,757
+ominous_opened_vaults:
+- 812,-7,752
+seen_spawners:
+- -412,4,-445
+- -412,4,-435
+- -406,-1,-440
+- -412,-6,-440
+- 780,-12,752
+- 785,-12,752
+- 795,5,757
+- 790,5,751
+activated_spawners:
+- -412,4,-445
+- -412,4,-435
+- -406,-1,-440
+- -412,-6,-440
+- 780,-12,752
+- 785,-12,752
+- 795,5,757
+- 790,5,751
+last_session:
+  available: true
+  duration_millis: 130043
+  vaults_seen: 1
+  vaults_opened: 2
+  ominous_vaults_opened: 0
+  spawners_seen: 2
+  spawners_triggered: 2
+  mobs_killed: 0
+  keys_used: 11
+  chamber_origin: 793, 3, 755
+next_chamber_index: 2
+chambers:
+- id: 793, 3, 755
+  name: 'Trial Chamber #1'
+  origin: 793, 3, 755
+  created_at_millis: 1775482314992
+  updated_at_millis: 1775482314992
+  first_seen_millis: 1775482314992
+  last_visited_millis: 1775482314992
+  total_vaults_opened: 2
+  total_ominous_vaults_opened: 0
+  total_spawners_seen: 2
+  total_spawners_triggered: 2
+  total_kills: 0
+  total_visits: 1
+  last_session_duration_millis: 130043
+  normal_vault_locations:
+  - 830, -6, 752
+  - 794, 1, 757
+  ominous_vault_locations: [
+    ]

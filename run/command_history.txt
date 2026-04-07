@@ -1,0 +1,5 @@
+/locate structure minecraft:trial_chambers
+/tp @a -416 ~ -432
+/tp @a 999 ~ 999
+/locate structure minecraft:trial_chambers
+/tp @a 752 ~ 784

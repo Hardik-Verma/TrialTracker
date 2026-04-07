@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "trialtracker",
+  "version": "${version}",
+  "name": "TrialTracker",
+  "description": "A polished client-side tracker for Minecraft trial chamber runs.",
+  "authors": [
+    "Pheonix"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/trialtracker",
+    "sources": "https://github.com/pheonix/trialtracker"
+  },
+  "license": "MIT",
+  "icon": "assets/trialtracker/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pheonix.trialtracker.TrialTrackerClient"
+    ],
+    "modmenu": [
+      "com.pheonix.trialtracker.gui.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18",
+    "minecraft": ">=1.21 <26.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config": "*"
+  },
+  "suggests": {
+    "modmenu": ">=17.0.0"
+  }
+}

@@ -1,0 +1,124 @@
+plugins {
+	id 'fabric-loom' version "${loom_version}"
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	mavenCentral()
+	maven {
+		name = 'Fabric'
+		url = 'https://maven.fabricmc.net/'
+	}
+	maven {
+		name = 'Terraformers'
+		url = 'https://maven.terraformersmc.com/releases/'
+	}
+	maven {
+		name = 'Shedaniel'
+		url = 'https://maven.shedaniel.me/'
+	}
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		trialtracker {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+sourceSets {
+	client {
+		java {
+			exclude 'com/pheonix/trialtracker/trialtracker/**'
+		}
+	}
+}
+
+fabricApi {
+	configureDataGeneration {
+		client = true
+	}
+}
+
+dependencies {
+	// To change the versions see the gradle.properties file
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	// Fabric API. This is technically optional, but you probably want it anyway.
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	// Bundles SnakeYAML inside your JAR so you don't need a separate dependency
+	implementation "org.yaml:snakeyaml:${project.snakeyaml_version}"
+	include "org.yaml:snakeyaml:${project.snakeyaml_version}"
+
+	modApi "me.shedaniel.cloth:cloth-config-fabric:${project.cloth_config_version}"
+	modCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+}
+
+processResources {
+	inputs.property 'version', project.version
+
+	filesMatching('fabric.mod.json') {
+		expand 'version': project.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+}
+
+java {
+	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
+	// if it is present.
+	// If you remove this line, sources will not be generated.
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+def base = "TrialTracker"
+def mcver = project.minecraft_version
+def modver = project.mod_version
+def fullver = "${mcver}-${modver}"
+
+// This sets the generic version for all archive outputs
+version = fullver
+
+jar {
+	archiveBaseName.set(base)
+	archiveVersion.set(fullver)
+	archiveClassifier.set("raw")
+	destinationDirectory.set(file("$buildDir/libs"))
+	from("LICENSE") {
+		rename { "${it}_${archiveBaseName.get()}" }
+	}
+}
+
+// Source jar
+tasks.withType(Jar).matching { it.name.contains('sources') }.configureEach {
+	archiveBaseName.set(base)
+	archiveVersion.set(fullver)
+	archiveClassifier.set("sources")
+	destinationDirectory.set(file("$buildDir/libs"))
+}
+
+// Remapped/release jar (what you ship!)
+tasks.withType(Jar).matching { it.name == 'remapJar' }.configureEach {
+	archiveBaseName.set(base)
+	archiveVersion.set(fullver)
+	archiveClassifier.set("")
+	destinationDirectory.set(file("$buildDir/libs"))
+}

@@ -1,0 +1,24 @@
+general:
+  global_enable: true
+  auto_hide_hud_outside_chamber: true
+  show_leave_message: true
+hud:
+  enabled: true
+  expanded_default: false
+  x: 8
+  y: 8
+  scale: 1.0
+tracking:
+  scan_radius: 8
+  auto_start_session: true
+  auto_reset_distance: 256
+markers:
+  enabled: true
+  opened_vaults: true
+  seen_vaults: true
+  spawners: true
+  vault_render_mode: COORDS_ONLY
+commands:
+  enabled: true
+debug:
+  logging: false
