@@ -1,21 +1,32 @@
-# **TrialTracker**
+# **TrialStats**
 
-A polished, client-side Minecraft Fabric mod built to help you track Trial Chamber runs in real time without needing any server-side setup.
+A polished, client-side Minecraft Fabric mod built to help you view Trial Chamber stats, session history, vault data, and run summaries without needing any server-side setup.
 
-**TrialTracker** is designed for players who want useful Trial Chamber information while keeping gameplay clean and readable. It gives you automatic tracking, in-game HUD support, chamber history, vault tracking, and configurable tools that make Trial runs easier to review without turning the mod into visual clutter.
+**TrialStats** was previously called **TrialTracker**. The name was changed to better represent what the mod actually does: it shows useful Trial Chamber statistics and session information for legitimate gameplay review.
 
-The goal of TrialTracker is simple:
-give players a smooth, lightweight tracking experience that feels helpful during the run and valuable after the run is over.
+TrialStats is **not** a hack client, cheat client, or unfair gameplay tool. It is a client-side stats and session utility designed to keep Trial Chamber information clean, readable, and easy to review.
+
+The goal of TrialStats is simple:
+give players a smooth, lightweight Trial Chamber stats experience that feels helpful during the run and valuable after the run is over.
 
 
-## **✦ What TrialTracker Does ✦**
+## **✦ Name Change Notice ✦**
 
-TrialTracker watches your Trial Chamber activity and helps you monitor important run information while you play.
+**TrialTracker is now TrialStats.**
+
+The name was changed because “TrialStats” better describes the mod’s purpose: Trial Chamber stats, history, vault data, and run summaries.
+
+Some internal IDs, config folders, old file names, package names, or older links may still use `trialtracker` for compatibility with existing installs. This is intentional and helps avoid breaking saved configs, saved chamber history, update checks, and existing downloads.
+
+
+## **✦ What TrialStats Does ✦**
+
+TrialStats watches your Trial Chamber activity and helps you monitor important run information while you play.
 
 It can:
 - detect Trial Chamber sessions
-- track useful run stats in real time
-- show a compact in-game HUD
+- show useful run stats in real time
+- display a compact in-game HUD
 - remember chamber history
 - save vault location data
 - give you menu-based access to previous runs and current session information
@@ -26,20 +37,20 @@ Everything is handled client-side, which means the mod works without requiring t
 
 ## **✦ Core Features ✦**
 
-- **Automatic Trial Chamber tracking**  
-  TrialTracker is built around real Trial Chamber gameplay and helps you keep track of what is happening during your run.
+- **Automatic Trial Chamber session detection**  
+  TrialStats is built around real Trial Chamber gameplay and helps you keep track of what is happening during your run.
 
 - **Real-time in-game HUD**  
   A clean HUD appears in the top-left and shows useful Trial information while keeping your screen readable.
 
-- **Session tracking**  
-  Track run progress, monitor what happened during the current session, and review the results when the run ends.
+- **Session stats**  
+  View run progress, monitor what happened during the current session, and review the results when the run ends.
 
 - **Trial history**  
   Save and review previous Trial Chamber runs so you can compare performance over time.
 
-- **Vault tracking**  
-  Track vault locations inside Trial Chambers for easier run review and navigation.
+- **Vault data**  
+  Save vault-related data from Trial Chambers for easier run review.
 
 - **Configurable settings**  
   Use the in-game configuration screen to control how the mod behaves and what information it shows.
@@ -50,17 +61,17 @@ Everything is handled client-side, which means the mod works without requiring t
 
 ## **✦ Main Systems ✦**
 
-### **Live Trial Tracking**
-While you are inside a Trial Chamber, TrialTracker can monitor the run and keep important information visible through the HUD and menus.
+### **Live Trial Stats**
+While you are inside a Trial Chamber, TrialStats can monitor the run and keep important information visible through the HUD and menus.
 
 ### **HUD Display**
-The HUD is designed to stay readable and compact. It gives you important Trial information without overwhelming the screen.
+The HUD is designed to stay readable and compact. It gives you useful Trial information without overwhelming the screen.
 
 ### **History and Review**
 Previous runs can be saved and viewed later so you can keep track of performance and progress.
 
-### **Vault Location Tracking**
-Vaults inside Trial Chambers can be tracked and stored as part of the overall Trial Chamber experience.
+### **Vault Data**
+Vault-related Trial Chamber data can be saved as part of your run history and review tools.
 
 ### **In-Game Configuration**
 Settings can be adjusted from inside Minecraft using Cloth Config, making it easy to personalize the mod without editing files manually.
@@ -68,7 +79,7 @@ Settings can be adjusted from inside Minecraft using Cloth Config, making it eas
 
 ## **✦ Screens and Menus ✦**
 
-TrialTracker includes multiple in-game views to keep the mod practical and easy to use.
+TrialStats includes multiple in-game views to keep the mod practical and easy to use.
 
 - **In-Game HUD**  
   Displays live Trial information while you play.
@@ -82,13 +93,13 @@ TrialTracker includes multiple in-game views to keep the mod practical and easy 
 - **Trial History Screen**  
   Lets you review previously saved Trial Chamber runs.
 
-- **Vault Tracking View**  
-  Helps you keep track of vault-related Trial data.
+- **Vault Data View**  
+  Helps you review saved vault-related Trial Chamber data.
 
 
 ## **✦ Compatibility ✦**
 
-TrialTracker is split into multiple dedicated builds to keep compatibility clean across Minecraft versions.
+TrialStats is split into multiple dedicated builds to keep compatibility clean across Minecraft versions.
 
 This is done intentionally so each supported version range can use the correct mappings and stay stable.
 
@@ -120,7 +131,7 @@ Always download the build that matches your Minecraft version.
 1. Install **Fabric Loader** for your Minecraft version  
 2. Install **Fabric API**  
 3. Install **Cloth Config**  
-4. Download the correct **TrialTracker** build for your Minecraft version  
+4. Download the correct **TrialStats** build for your Minecraft version  
 5. Place the `.jar` file in your Minecraft `mods` folder  
 6. Launch the game using Fabric  
 
@@ -129,29 +140,29 @@ If you use **Mod Menu**, you can also access the config screen more easily from 
 
 ## **✦ Usage ✦**
 
-Once installed, TrialTracker is meant to be simple to use.
+Once installed, TrialStats is meant to be simple to use.
 
 ### **Basic usage**
 - Launch Minecraft with the mod installed
-- Press the configured key to open TrialTracker
+- Press the configured key to open TrialStats
 - Enter a Trial Chamber
 - Let the mod monitor the run
 - Use the HUD and menus to view current and saved information
 
 ### **Default interaction**
-- Open the TrialTracker menu with the configured keybind  
+- Open the TrialStats menu with the configured keybind  
   *(default key may vary depending on your version or local config)*
 
 ### **What you can do**
 - View live Trial information through the HUD
-- Open menus for session and history tracking
-- Review vault-related data
+- Open menus for session and history stats
+- Review saved vault-related data
 - Change settings from the config screen
 
 
 ## **✦ Performance ✦**
 
-TrialTracker is designed to stay lightweight and efficient.
+TrialStats is designed to stay lightweight and efficient.
 
 ### **Performance goals**
 - No unnecessary visual clutter
@@ -167,14 +178,28 @@ TrialTracker is designed to stay lightweight and efficient.
 
 ## **✦ Client-Side Only ✦**
 
-TrialTracker is a **client-side mod**.
+TrialStats is a **client-side mod**.
 
 That means:
 - the server does **not** need to install it
 - it can be used in **singleplayer**
-- it can also be used in **multiplayer** as a client-side utility mod
+- it can also be used in **multiplayer** as a client-side stats utility
 
 This makes it easier to use without requiring server-side support or setup.
+
+
+## **✦ Fair Use Notice ✦**
+
+TrialStats is designed for personal stats, session review, and Trial Chamber history.
+
+It does **not**:
+- give server-side advantages
+- modify server behavior
+- automate gameplay
+- reveal hidden server information
+- act as a hack client or cheat client
+
+It only works with information available to your client during normal gameplay.
 
 
 ## **✦ Notes ✦**
@@ -182,18 +207,26 @@ This makes it easier to use without requiring server-side support or setup.
 - Always install the correct build for your Minecraft version
 - **Fabric API** and **Cloth Config** are required
 - **Mod Menu** is optional but recommended
-- TrialTracker is intended to stay lightweight, readable, and easy to use
+- TrialStats is intended to stay lightweight, readable, and easy to use
 - If you use the wrong build for your version, the mod may not load correctly
+- Some internal compatibility names may still say `trialtracker` because this mod was previously called TrialTracker
 
 
 ## **✦ Premium ✦**
 
-TrialTracker also has a **Premium** version available through the official website.
+TrialStats also has a **Premium** version available through the official website.
 
 Premium is intended for players who want a more advanced experience beyond the public release.
 
 ### **Official website**
 **https://trialtracker.wuaze.com**
+
+### **Premium includes**
+- More advanced run stats
+- Premium dashboard access
+- Account-based premium downloads
+- Extra review tools
+- Future premium updates
 
 ### **Premium flow**
 Through the website, users can:
@@ -225,14 +258,14 @@ Developed by **_Pheonix**
 
 ## **✦ Summary ✦**
 
-TrialTracker is built to give Trial Chamber players a cleaner and smarter way to track runs.
+TrialStats is built to give Trial Chamber players a cleaner and smarter way to view run stats.
 
 It focuses on:
 - real-time Trial information
 - clean HUD design
-- useful history tracking
-- vault tracking
+- useful history stats
+- vault-related run data
 - lightweight performance
 - easy in-game configuration
 
-If you want a Fabric mod that helps with Trial Chamber tracking without filling your screen with junk, TrialTracker is built for exactly that.
+If you want a Fabric mod that helps you review Trial Chamber runs without filling your screen with junk, TrialStats is built for exactly that.
